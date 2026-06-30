@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\8ursa\\source\\repos\\\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{313D9EE8-D2C1-BC5B-10BD-3DC502048E2E}|\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E\\\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E.csproj|c:\\users\\8ursa\\source\\repos\\\u043C\u0430\u0433\u0430\u0437\u0438\u043D \u0434\u0438\u0442\u044F\u0447\u0438\u0445 \u0456\u0433\u0440\u0430\u0448\u043E\\\u043C\u0430\u0433\u0430\u0437\u0438\u043D \u0434\u0438\u0442\u044F\u0447\u0438\u0445 \u0456\u0433\u0440\u0430\u0448\u043E\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{313D9EE8-D2C1-BC5B-10BD-3DC502048E2E}|\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E\\\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E.csproj|solutionrelative:\u043C\u0430\u0433\u0430\u0437\u0438\u043D \u0434\u0438\u0442\u044F\u0447\u0438\u0445 \u0456\u0433\u0440\u0430\u0448\u043E\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E\\\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E\\Program.cs",
+              "RelativeDocumentMoniker": "\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E\\Program.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E\\\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E\\Program.cs",
+              "RelativeToolTip": "\u041C\u0410\u0413\u0410\u0417\u0418\u041D \u0414\u0418\u0422\u042F\u0427\u0418\u0425 \u0406\u0413\u0420\u0410\u0428\u041E\\Program.cs",
+              "ViewState": "AgIAAEsBAAAAAAAAAAAIwGwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:08:40.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

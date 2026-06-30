@@ -1,0 +1,14 @@
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\bin\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.exe
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\bin\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.deps.json
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\bin\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.runtimeconfig.json
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\bin\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.dll
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\bin\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.pdb
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\obj\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\obj\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.AssemblyInfoInputs.cache
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\obj\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.AssemblyInfo.cs
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\obj\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.csproj.CoreCompileInputs.cache
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\obj\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.dll
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\obj\Debug\net10.0\refint\МАГАЗИН ДИТЯЧИХ ІГРАШО.dll
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\obj\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.pdb
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\obj\Debug\net10.0\МАГАЗИН ДИТЯЧИХ ІГРАШО.genruntimeconfig.cache
+C:\Users\8ursa\source\repos\МАГАЗИН ДИТЯЧИХ ІГРАШО\МАГАЗИН ДИТЯЧИХ ІГРАШО\obj\Debug\net10.0\ref\МАГАЗИН ДИТЯЧИХ ІГРАШО.dll
